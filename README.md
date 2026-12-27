@@ -1,3 +1,5 @@
+> **This repository has moved.** Development continues in [dipo33/DipoMoneyMod](https://github.com/dipo33/DipoMoneyMod), on the [`mc/1.13.2`](https://github.com/dipo33/DipoMoneyMod/tree/mc/1.13.2) branch.
+
 -------------------------
 Dipo's Money Mod [1.13.2]
 -------------------------
